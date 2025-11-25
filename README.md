@@ -37,7 +37,7 @@ npm start
 
 ## Tech Stack
 
-- **Next.js 14** - React framework
+- **Next.js 15** - React framework
 - **TypeScript** - Type safety
 - **Tailwind CSS** - Styling
 - **Local Storage** - Data persistence
